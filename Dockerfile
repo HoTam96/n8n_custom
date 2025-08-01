@@ -1,0 +1,3 @@
+FROM n8nio/n8n:latest
+
+# (Tùy chọn) Thêm cấu hình nếu cần, ví dụ thêm plugin, fonts...
